@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#202039"><title>晚风过桥 · 岚川散步</title><style>/*@STYLE*/</style></head><body>
+<canvas id="scene" aria-label="岚川河畔，移动鼠标环视，单击画面锁定鼠标，WASD 行走"></canvas>
+<div id="loading"><span>晚风过桥</span><small>正在点亮河岸的街灯…</small></div>
+<div id="hud">
+ <div id="location"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg><div id="place">岚川二丁目</div></div>
+ <nav aria-label="散步工具">
+ <button id="sound" aria-label="环境音" title="环境音 M"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="waves" d="M15.5 8a6 6 0 0 1 0 8M18.5 5a10 10 0 0 1 0 14"/><path id="silent" d="m16 10 5 5m0-5-5 5"/></svg></button>
+ <button id="photo" aria-label="拍照" title="拍照 P"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></svg></button>
+ <button id="fullscreen" aria-label="全屏" title="全屏 F"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+ <button id="pause" aria-label="暂停" title="暂停 Esc"><svg viewBox="0 0 24 24"><path stroke-width="3.4" d="M8 6v12m8-12v12"/></svg></button>
+ </nav>
+ <div id="hint"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 行走</span><span>移动鼠标环视 · 单击锁定</span><span><kbd>Shift</kbd> 快走</span><span><kbd>P</kbd> 拍照</span><span><kbd>Esc</kbd> 暂停</span></div>
+ <div id="stick"><i></i></div><div id="mobile">左侧摇杆行走　右侧拖动环视</div>
+</div>
+<div id="notice" role="status"></div><div id="flash"></div>
+<section id="menu" hidden><div class="panel"><div class="eyebrow">岚 川　/　暮 色 散 步</div><h1>晚风过桥</h1><p id="mwhere">岚川二丁目</p><button id="resume">继续散步</button><button id="reset">回到便利店</button><div class="actions"><button id="quality">画质 · 自动</button><button id="help">操作说明</button></div><div id="keys" hidden>WASD 或方向键行走，按住 Shift 快走。<br>移动鼠标环视，单击画面可锁定鼠标。<br>Esc 释放鼠标并暂停，P 保存无界面照片。<br>M 声音　F 全屏　H 隐藏界面<br>沿河走到桥边，等一班亮着灯的电车。</div></div></section>
+<!--@LICENSE--><script>/*@BUNDLE*/</script></body></html>

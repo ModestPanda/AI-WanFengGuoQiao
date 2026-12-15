@@ -1,0 +1,1 @@
+{"name":"evening-walk","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node tools/build.mjs"},"dependencies":{"three":"0.160.1"},"devDependencies":{"esbuild":"0.25.5"}}
