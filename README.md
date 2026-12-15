@@ -2,6 +2,18 @@
 
 一个离线运行的日系河岸第一人称散步 Demo。画面为实时 3D 渲染。没有任务箭头或计时要求，站在桥边等下一班电车即可。
 
+## 游戏截图
+
+[![岚川二丁目，晚霞下的便利店与河岸街道](docs/screenshots/arrival.jpg)](docs/screenshots/arrival.jpg)
+
+<p align="center">
+  <a href="docs/screenshots/bridge.jpg"><img src="docs/screenshots/bridge.jpg" width="49%" alt="亮着车灯的电车驶过岚川铁路桥" /></a>
+  <a href="docs/screenshots/water.jpg"><img src="docs/screenshots/water.jpg" width="49%" alt="河面倒映着晚霞和对岸的灯光" /></a>
+  <br />
+  <a href="docs/screenshots/coffee.jpg"><img src="docs/screenshots/coffee.jpg" width="49%" alt="街边亮着暖灯的咖啡馆" /></a>
+  <a href="docs/screenshots/books.jpg"><img src="docs/screenshots/books.jpg" width="49%" alt="路口的书店与自动售货机" /></a>
+</p>
+
 ## 打开
 
 在 Windows 上双击 index.html，或把它拖到 Chrome / Edge 窗口。只带走这个文件也能运行；无需安装、联网、登录或本地服务器。需要浏览器支持 WebGL。首次按键或点击场景后才会有声音。若帧率不稳，按 Esc 切换至「流畅」。
